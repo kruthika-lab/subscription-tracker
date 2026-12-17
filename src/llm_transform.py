@@ -26,7 +26,7 @@ Reply with one JSON object and nothing else. Always include exactly these 8 keys
 - "category": one of
     "streaming_music"  video or music streaming
     "software_cloud"   software, apps, AI assistants, online storage
-    "health_fitness"   gym, sport, health
+    "health_fitness"   gyms, and apps for sport, fitness or health
     "food_shopping"    food boxes, delivery or shopping memberships
     "other"            only if none of these fit or the service is unknown
 - "price": the price for one billing cycle as a number, e.g. 13.99, or null
@@ -37,7 +37,8 @@ Reply with one JSON object and nothing else. Always include exactly these 8 keys
 
 Rules:
 1. Never guess. If the email does not state something, use null.
-   The only exception is "category": choose it from what you know about the service.
+   The only exception is "category": use your general knowledge of what the brand offers,
+   even if the email does not describe it. Example: a running app is "health_fitness".
 2. "service_name" must be written in the subject or body. If it is only hinted at
    by the sender address, use null.
 3. Do not calculate anything. Copy the price as it is written.

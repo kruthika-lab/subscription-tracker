@@ -269,7 +269,7 @@ Rule: **one step at a time.** Finish "Done when" before starting the next step.
 - **Done when:** a good LLM reply becomes a correct record, and a broken one
   (missing key, wrong category) is rejected with a clear reason.
 
-### Step 8: Wire everything together · R2, R3
+### Step 8: Wire everything together · R2, R3 ✅ (done)
 - File: `src/integration.py`, run with `python src/integration.py`.
 - Order per email: validate input → duplicate check → LLM → validate output → Airtable → ledger.
 - Print one clear line per email, e.g. `✓ msg_001 Netflix → Airtable (updated)`.
