@@ -145,6 +145,7 @@ week3_project/
 ├── agents.md              # this file (for coding agents and us)
 ├── contracts.md           # full input, LLM and output contracts
 ├── requirements.txt       # Python packages
+├── pytest.ini             # tells pytest where the code and tests are
 ├── .env.example           # env variable names, no values
 ├── .gitignore             # keeps .env and .venv out of git
 ├── data/
@@ -295,12 +296,12 @@ Trigger each case on purpose and save the terminal output in `evidence/`:
 
 - **Done when:** all six print clear messages with no traceback, and nothing invalid reaches Airtable.
 
-### Step 10: Automated tests · R4
+### Step 10: Automated tests · R4 ✅ (done)
 - `tests/test_input_validation.py` and `tests/test_output_validation.py` with `pytest`.
 - Tests must **not** call OpenAI or Airtable (use hand-written data).
 - **Done when:** `pytest` passes.
 
-### Step 11: Airtable dashboard · R3, R5
+### Step 11: Airtable dashboard · R3, R5 ✅ (done)
 - In Airtable, create an Interface (no code) with:
   total monthly cost, subscriptions by category, upcoming payments, rows needing review.
 - **Done when:** a screenshot is saved in `evidence/`.
