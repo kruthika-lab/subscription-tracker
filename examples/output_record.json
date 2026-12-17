@@ -1,0 +1,15 @@
+{
+  "Service": "Netflix",
+  "Plan": "Standard",
+  "Category": "streaming_music",
+  "Price": 13.99,
+  "Currency": "EUR",
+  "Billing Cycle": "monthly",
+  "Monthly Cost": 13.99,
+  "Next Payment Date": "2027-01-01",
+  "Status": "Active",
+  "Needs Review": false,
+  "Review Reason": "",
+  "Last Email ID": "msg_002",
+  "Last Email Date": "2026-12-01"
+}

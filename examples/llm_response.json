@@ -1,0 +1,10 @@
+{
+  "email_type": "renewal",
+  "service_name": "Netflix",
+  "plan_name": "Standard",
+  "category": "streaming_music",
+  "price": 13.99,
+  "currency": "EUR",
+  "billing_cycle": "monthly",
+  "next_payment_date": "2027-01-01"
+}

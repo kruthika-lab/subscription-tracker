@@ -1,0 +1,22 @@
+[
+  {
+    "email_id": "msg_101",
+    "sender": "billing@netflix.example",
+    "subject": "Your Netflix membership has been renewed",
+    "received_at": "2026-12-01T09:15:00Z"
+  },
+  {
+    "email_id": "msg_102",
+    "sender": "no-reply@spotify.example",
+    "subject": "Your Spotify Premium has renewed",
+    "received_at": "last Tuesday",
+    "body": "Your Spotify Premium plan has been renewed for €10.99 per month."
+  },
+  {
+    "email_id": 103,
+    "sender": "hello@canva.example",
+    "subject": "Your free trial ends soon",
+    "received_at": "2026-12-12T07:00:00Z",
+    "body": "Your Canva Pro free trial ends on 19 December 2026. Then it costs €11.99 per month."
+  }
+]
