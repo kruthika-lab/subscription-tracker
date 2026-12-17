@@ -6,7 +6,8 @@ and keeps one row per subscription in Airtable.
 **The problem:** People sign up for streaming, apps, gyms and food boxes, then forget about them.
 The emails get lost in a full inbox, and free trials quietly turn into paid plans.
 
-**Who it is for:** Bootcamp students who want one clear view of what they pay for.
+**Who it is for:** Anyone who wants one clear view of what they pay for, such as students and households.
+Budgeting apps and banks could also use the same idea to show customers their subscriptions.
 
 ![Airtable dashboard](evidence/dashboard.png)
 
@@ -171,7 +172,7 @@ email. Python removed the price and marked the row for review.
 | `src/output_validation.py` | Checks the LLM reply and applies the Python rules |
 | `src/airtable_client.py` | Sends the row to Airtable |
 | `src/failure_demo.py` | Triggers the six failure cases |
-| `tests/` | Automated tests for both validation files |
+| `tests/` | Automated tests for both validation files and the full flow (with a fake LLM and Airtable) |
 | `pytest.ini` | Tells pytest where the code and tests are |
 | `examples/` | A valid input, an invalid input, an LLM reply and an Airtable record |
 | `evidence/` | Dashboard screenshot, failure output and run log |

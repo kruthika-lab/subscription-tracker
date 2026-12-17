@@ -16,7 +16,8 @@ hundreds of other emails. Free trials quietly turn into paid plans.
 creates or updates one row per subscription in an **Airtable** table. An Airtable dashboard
 shows all subscriptions, the total monthly cost, and upcoming payments.
 
-**Who it is for:** Bootcamp students (people like us) who want one clear view of what they pay for.
+**Who it is for:** Anyone who wants one clear view of what they pay for, such as students and households.
+Budgeting apps and banks could also use the same idea to show customers their subscriptions.
 
 **Flow:**
 
@@ -170,7 +171,8 @@ week3_project/
 │   └── run_log.jsonl         # one line per email per run
 └── tests/
     ├── test_input_validation.py
-    └── test_output_validation.py
+    ├── test_output_validation.py
+    └── test_integration.py      # full flow with a fake LLM and Airtable
 ```
 
 ---
@@ -298,6 +300,7 @@ Trigger each case on purpose and save the terminal output in `evidence/`:
 
 ### Step 10: Automated tests · R4 ✅ (done)
 - `tests/test_input_validation.py` and `tests/test_output_validation.py` with `pytest`.
+- `tests/test_integration.py`: the full flow with a fake LLM and a fake Airtable.
 - Tests must **not** call OpenAI or Airtable (use hand-written data).
 - **Done when:** `pytest` passes.
 
@@ -306,12 +309,12 @@ Trigger each case on purpose and save the terminal output in `evidence/`:
   total monthly cost, subscriptions by category, upcoming payments, rows needing review.
 - **Done when:** a screenshot is saved in `evidence/`.
 
-### Step 12: README · R5
+### Step 12: README · R5 ✅ (done)
 - Purpose, audience, flow, setup, env variable names, run commands, file map,
   failure-case table, one limitation, one next improvement.
 - **Done when:** a classmate can run the project using only the README.
 
-### Step 13: Clean run and submit · R5
+### Step 13: Clean run and submit · R5 ✅ (done)
 - Delete `.venv`, follow the README exactly, fix anything missing.
 - Commit, create an empty GitHub repo, push.
 - Check that no key was ever committed: `git log -p | Select-String "sk-"` returns nothing.
@@ -329,17 +332,17 @@ Trigger each case on purpose and save the terminal output in `evidence/`:
 
 ## 7. Definition of done
 
-- [ ] Input, LLM and output contracts written in `contracts.md`
-- [ ] Happy path runs: emails → LLM → validation → Airtable
-- [ ] The LLM does only one job: extraction and classification
-- [ ] Output is validated before it is sent
-- [ ] All six failure cases handled, with evidence saved
-- [ ] Duplicates are never sent twice
-- [ ] Examples saved in `examples/`
-- [ ] `pytest` passes
-- [ ] Airtable dashboard shows monthly cost and upcoming payments
-- [ ] README complete; clean-environment run works
-- [ ] No secrets in the repository
+- [x] Input, LLM and output contracts written in `contracts.md`
+- [x] Happy path runs: emails → LLM → validation → Airtable
+- [x] The LLM does only one job: extraction and classification
+- [x] Output is validated before it is sent
+- [x] All six failure cases handled, with evidence saved
+- [x] Duplicates are never sent twice
+- [x] Examples saved in `examples/`
+- [x] `pytest` passes
+- [x] Airtable dashboard shows monthly cost and upcoming payments
+- [x] README complete; clean-environment run works
+- [x] No secrets in the repository
 - [ ] Repository link submitted
 
 ---
