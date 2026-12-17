@@ -140,9 +140,9 @@ The saved output is in [evidence/failure_cases.txt](evidence/failure_cases.txt).
 
 One bad email never stops the others.
 
-### Real problems found while building
+### Problems found while building
 
-The six cases above are triggered on purpose. These problems really happened:
+These problems really happened:
 
 | Problem | How it was found | Result |
 |---|---|---|
