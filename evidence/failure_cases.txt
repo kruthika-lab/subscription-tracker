@@ -1,0 +1,26 @@
+Failure cases, triggered on purpose
+
+1. Missing required input field
+   ✗ demo_001: missing required field 'body'
+   Saved in Airtable: no
+
+2. Invalid input type
+   ✗ 101: email_id must be a string
+   Saved in Airtable: no
+
+3. LLM reply is not valid JSON
+   ✗ demo_001: LLM reply is not valid JSON
+   Saved in Airtable: no
+
+4. LLM reply is missing a required field
+   ✗ demo_001: LLM reply missing 'category'
+   Saved in Airtable: no
+
+5. Airtable failure (wrong token)
+   ✗ demo_001: Airtable error 401: the token is wrong, check AIRTABLE_API_KEY (Authentication required)
+   Saved in Airtable: no
+
+6. Duplicate email
+   ↺ demo_001: duplicate, already processed
+   Saved in Airtable: no
+

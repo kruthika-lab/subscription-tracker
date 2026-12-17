@@ -1,0 +1,76 @@
+{"time": "2026-12-17T10:38:51+00:00", "email_id": "msg_005", "result": "sent", "detail": "✓ msg_005: FitClub → Airtable (dry run, not sent)", "dry_run": true}
+{"time": "2026-12-17T10:38:52+00:00", "email_id": "msg_007", "result": "sent", "detail": "✓ msg_007: Microsoft 365 → Airtable (dry run, not sent)", "dry_run": true}
+{"time": "2026-12-17T10:38:52+00:00", "email_id": "msg_007", "result": "duplicate", "detail": "↺ msg_007: duplicate, already processed", "dry_run": true}
+{"time": "2026-12-17T10:38:54+00:00", "email_id": "msg_001", "result": "sent", "detail": "✓ msg_001: Netflix → Airtable (dry run, not sent)", "dry_run": true}
+{"time": "2026-12-17T10:38:55+00:00", "email_id": "msg_003", "result": "sent", "detail": "✓ msg_003: Spotify → Airtable (dry run, not sent)", "dry_run": true}
+{"time": "2026-12-17T10:38:57+00:00", "email_id": "msg_002", "result": "sent", "detail": "✓ msg_002: Netflix → Airtable (dry run, not sent)", "dry_run": true}
+{"time": "2026-12-17T10:38:59+00:00", "email_id": "msg_004", "result": "sent", "detail": "✓ msg_004: FitClub → Airtable (dry run, not sent)", "dry_run": true}
+{"time": "2026-12-17T10:39:01+00:00", "email_id": "msg_009", "result": "needs review", "detail": "✓ msg_009: ChatGPT → Airtable (dry run, not sent) ⚠ needs review: currency not EUR", "dry_run": true}
+{"time": "2026-12-17T10:39:02+00:00", "email_id": "msg_011", "result": "skipped", "detail": "– msg_011: skipped, not a subscription email", "dry_run": true}
+{"time": "2026-12-17T10:39:03+00:00", "email_id": "msg_012", "result": "skipped", "detail": "– msg_012: skipped, not a subscription email", "dry_run": true}
+{"time": "2026-12-17T10:39:04+00:00", "email_id": "msg_006", "result": "sent", "detail": "✓ msg_006: Canva → Airtable (dry run, not sent)", "dry_run": true}
+{"time": "2026-12-17T10:39:06+00:00", "email_id": "msg_008", "result": "needs review", "detail": "✓ msg_008: HelloFresh → Airtable (dry run, not sent) ⚠ needs review: price missing", "dry_run": true}
+{"time": "2026-12-17T10:39:08+00:00", "email_id": "msg_010", "result": "needs review", "detail": "✓ msg_010: Unknown service (from billing@pay-services.example) → Airtable (dry run, not sent) ⚠ needs review: service name missing", "dry_run": true}
+{"time": "2026-12-17T10:39:12+00:00", "email_id": "msg_101", "result": "rejected", "detail": "✗ msg_101: missing required field 'body'", "dry_run": false}
+{"time": "2026-12-17T10:39:12+00:00", "email_id": "msg_102", "result": "rejected", "detail": "✗ msg_102: received_at is not a valid date-time", "dry_run": false}
+{"time": "2026-12-17T10:39:12+00:00", "email_id": 103, "result": "rejected", "detail": "✗ 103: email_id must be a string", "dry_run": false}
+{"time": "2026-12-17T10:39:30+00:00", "email_id": "msg_005", "result": "sent", "detail": "✓ msg_005: FitClub → Airtable (created)", "dry_run": false}
+{"time": "2026-12-17T10:39:32+00:00", "email_id": "msg_007", "result": "sent", "detail": "✓ msg_007: Microsoft 365 → Airtable (created)", "dry_run": false}
+{"time": "2026-12-17T10:39:32+00:00", "email_id": "msg_007", "result": "duplicate", "detail": "↺ msg_007: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T10:39:35+00:00", "email_id": "msg_001", "result": "sent", "detail": "✓ msg_001: Netflix → Airtable (created)", "dry_run": false}
+{"time": "2026-12-17T10:39:37+00:00", "email_id": "msg_003", "result": "sent", "detail": "✓ msg_003: Spotify → Airtable (created)", "dry_run": false}
+{"time": "2026-12-17T10:39:40+00:00", "email_id": "msg_002", "result": "sent", "detail": "✓ msg_002: Netflix → Airtable (updated)", "dry_run": false}
+{"time": "2026-12-17T10:39:43+00:00", "email_id": "msg_004", "result": "sent", "detail": "✓ msg_004: FitClub → Airtable (updated)", "dry_run": false}
+{"time": "2026-12-17T10:39:45+00:00", "email_id": "msg_009", "result": "needs review", "detail": "✓ msg_009: ChatGPT → Airtable (created) ⚠ needs review: currency not EUR", "dry_run": false}
+{"time": "2026-12-17T10:39:47+00:00", "email_id": "msg_011", "result": "skipped", "detail": "– msg_011: skipped, not a subscription email", "dry_run": false}
+{"time": "2026-12-17T10:39:48+00:00", "email_id": "msg_012", "result": "skipped", "detail": "– msg_012: skipped, not a subscription email", "dry_run": false}
+{"time": "2026-12-17T10:39:51+00:00", "email_id": "msg_006", "result": "sent", "detail": "✓ msg_006: Canva → Airtable (created)", "dry_run": false}
+{"time": "2026-12-17T10:39:53+00:00", "email_id": "msg_008", "result": "needs review", "detail": "✓ msg_008: HelloFresh → Airtable (created) ⚠ needs review: price missing", "dry_run": false}
+{"time": "2026-12-17T10:39:55+00:00", "email_id": "msg_010", "result": "needs review", "detail": "✓ msg_010: Unknown service (from billing@pay-services.example) → Airtable (created) ⚠ needs review: service name missing", "dry_run": false}
+{"time": "2026-12-17T10:40:00+00:00", "email_id": "msg_005", "result": "duplicate", "detail": "↺ msg_005: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T10:40:00+00:00", "email_id": "msg_007", "result": "duplicate", "detail": "↺ msg_007: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T10:40:00+00:00", "email_id": "msg_007", "result": "duplicate", "detail": "↺ msg_007: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T10:40:00+00:00", "email_id": "msg_001", "result": "duplicate", "detail": "↺ msg_001: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T10:40:00+00:00", "email_id": "msg_003", "result": "duplicate", "detail": "↺ msg_003: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T10:40:00+00:00", "email_id": "msg_002", "result": "duplicate", "detail": "↺ msg_002: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T10:40:00+00:00", "email_id": "msg_004", "result": "duplicate", "detail": "↺ msg_004: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T10:40:00+00:00", "email_id": "msg_009", "result": "duplicate", "detail": "↺ msg_009: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T10:40:00+00:00", "email_id": "msg_011", "result": "duplicate", "detail": "↺ msg_011: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T10:40:00+00:00", "email_id": "msg_012", "result": "duplicate", "detail": "↺ msg_012: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T10:40:00+00:00", "email_id": "msg_006", "result": "duplicate", "detail": "↺ msg_006: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T10:40:00+00:00", "email_id": "msg_008", "result": "duplicate", "detail": "↺ msg_008: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T10:40:00+00:00", "email_id": "msg_010", "result": "duplicate", "detail": "↺ msg_010: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T11:10:21+00:00", "email_id": "msg_005", "result": "duplicate", "detail": "↺ msg_005: duplicate, already processed", "dry_run": true}
+{"time": "2026-12-17T11:10:21+00:00", "email_id": "msg_007", "result": "duplicate", "detail": "↺ msg_007: duplicate, already processed", "dry_run": true}
+{"time": "2026-12-17T11:10:21+00:00", "email_id": "msg_007", "result": "duplicate", "detail": "↺ msg_007: duplicate, already processed", "dry_run": true}
+{"time": "2026-12-17T11:10:21+00:00", "email_id": "msg_001", "result": "duplicate", "detail": "↺ msg_001: duplicate, already processed", "dry_run": true}
+{"time": "2026-12-17T11:10:21+00:00", "email_id": "msg_003", "result": "duplicate", "detail": "↺ msg_003: duplicate, already processed", "dry_run": true}
+{"time": "2026-12-17T11:10:21+00:00", "email_id": "msg_002", "result": "duplicate", "detail": "↺ msg_002: duplicate, already processed", "dry_run": true}
+{"time": "2026-12-17T11:10:21+00:00", "email_id": "msg_004", "result": "duplicate", "detail": "↺ msg_004: duplicate, already processed", "dry_run": true}
+{"time": "2026-12-17T11:10:21+00:00", "email_id": "msg_009", "result": "duplicate", "detail": "↺ msg_009: duplicate, already processed", "dry_run": true}
+{"time": "2026-12-17T11:10:21+00:00", "email_id": "msg_011", "result": "duplicate", "detail": "↺ msg_011: duplicate, already processed", "dry_run": true}
+{"time": "2026-12-17T11:10:21+00:00", "email_id": "msg_012", "result": "duplicate", "detail": "↺ msg_012: duplicate, already processed", "dry_run": true}
+{"time": "2026-12-17T11:10:21+00:00", "email_id": "msg_006", "result": "duplicate", "detail": "↺ msg_006: duplicate, already processed", "dry_run": true}
+{"time": "2026-12-17T11:10:23+00:00", "email_id": "msg_015", "result": "sent", "detail": "✓ msg_015: Deezer → Airtable (dry run, not sent)", "dry_run": true}
+{"time": "2026-12-17T11:10:25+00:00", "email_id": "msg_013", "result": "sent", "detail": "✓ msg_013: Disney+ → Airtable (dry run, not sent)", "dry_run": true}
+{"time": "2026-12-17T11:10:25+00:00", "email_id": "msg_008", "result": "duplicate", "detail": "↺ msg_008: duplicate, already processed", "dry_run": true}
+{"time": "2026-12-17T11:10:25+00:00", "email_id": "msg_010", "result": "duplicate", "detail": "↺ msg_010: duplicate, already processed", "dry_run": true}
+{"time": "2026-12-17T11:10:27+00:00", "email_id": "msg_014", "result": "sent", "detail": "✓ msg_014: Strava → Airtable (dry run, not sent)", "dry_run": true}
+{"time": "2026-12-17T11:10:28+00:00", "email_id": "msg_016", "result": "sent", "detail": "✓ msg_016: Deezer → Airtable (dry run, not sent)", "dry_run": true}
+{"time": "2026-12-17T11:14:42+00:00", "email_id": "msg_005", "result": "duplicate", "detail": "↺ msg_005: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T11:14:42+00:00", "email_id": "msg_007", "result": "duplicate", "detail": "↺ msg_007: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T11:14:42+00:00", "email_id": "msg_007", "result": "duplicate", "detail": "↺ msg_007: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T11:14:42+00:00", "email_id": "msg_001", "result": "duplicate", "detail": "↺ msg_001: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T11:14:42+00:00", "email_id": "msg_003", "result": "duplicate", "detail": "↺ msg_003: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T11:14:42+00:00", "email_id": "msg_002", "result": "duplicate", "detail": "↺ msg_002: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T11:14:42+00:00", "email_id": "msg_004", "result": "duplicate", "detail": "↺ msg_004: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T11:14:42+00:00", "email_id": "msg_009", "result": "duplicate", "detail": "↺ msg_009: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T11:14:42+00:00", "email_id": "msg_011", "result": "duplicate", "detail": "↺ msg_011: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T11:14:42+00:00", "email_id": "msg_012", "result": "duplicate", "detail": "↺ msg_012: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T11:14:42+00:00", "email_id": "msg_006", "result": "duplicate", "detail": "↺ msg_006: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T11:14:45+00:00", "email_id": "msg_015", "result": "sent", "detail": "✓ msg_015: Deezer → Airtable (created)", "dry_run": false}
+{"time": "2026-12-17T11:14:48+00:00", "email_id": "msg_013", "result": "sent", "detail": "✓ msg_013: Disney+ → Airtable (created)", "dry_run": false}
+{"time": "2026-12-17T11:14:48+00:00", "email_id": "msg_008", "result": "duplicate", "detail": "↺ msg_008: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T11:14:48+00:00", "email_id": "msg_010", "result": "duplicate", "detail": "↺ msg_010: duplicate, already processed", "dry_run": false}
+{"time": "2026-12-17T11:14:50+00:00", "email_id": "msg_014", "result": "sent", "detail": "✓ msg_014: Strava → Airtable (created)", "dry_run": false}
+{"time": "2026-12-17T11:14:53+00:00", "email_id": "msg_016", "result": "sent", "detail": "✓ msg_016: Deezer → Airtable (updated)", "dry_run": false}

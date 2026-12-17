@@ -1,0 +1,8 @@
+{
+  "email_id": "msg_002",
+  "sender": "billing@netflix.example",
+  "subject": "Your Netflix membership has been renewed",
+  "received_at": "2026-12-01T09:15:00Z",
+  "body": "Your Standard plan has been renewed. Amount charged: €13.99 per month. Next payment date: 1 January 2027.",
+  "recipient_name": "Alex"
+}

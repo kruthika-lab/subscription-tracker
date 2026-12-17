@@ -156,7 +156,8 @@ week3_project/
 │   ├── llm_transform.py      # builds the prompt, calls OpenAI, parses JSON
 │   ├── output_validation.py  # checks LLM JSON + applies Python rules
 │   ├── airtable_client.py    # sends the record to Airtable (with retries)
-│   └── integration.py        # entry point: runs the whole flow
+│   ├── integration.py        # entry point: runs the whole flow
+│   └── failure_demo.py       # triggers the six failure cases on purpose
 ├── examples/
 │   ├── input_valid.json
 │   ├── input_invalid.json
@@ -186,6 +187,7 @@ copy .env.example .env        # then fill in your own keys
 python src/integration.py                     # full run → Airtable
 python src/integration.py --dry-run           # everything except Airtable
 python src/integration.py --input data/emails_invalid.json   # see input errors
+python src/failure_demo.py                    # show the six failure cases
 
 # test
 pytest
@@ -279,7 +281,7 @@ Rule: **one step at a time.** Finish "Done when" before starting the next step.
 - **Done when:** a full run fills Airtable, and a summary prints at the end
   (sent / skipped / rejected / needs review).
 
-### Step 9: Failure cases and evidence · R4
+### Step 9: Failure cases and evidence · R4 ✅ (done)
 Trigger each case on purpose and save the terminal output in `evidence/`:
 
 | Case | How to trigger | Expected message |
