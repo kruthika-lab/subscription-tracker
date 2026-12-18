@@ -178,7 +178,7 @@ email. Python removed the price and marked the row for review.
 | `pytest.ini` | Tells pytest where the code and tests are |
 | `examples/` | A valid input, an invalid input, an LLM reply and an Airtable record |
 | `evidence/` | Dashboard screenshot, failure output and run log |
-| `presentation/` | Demo slides (PDF to view on GitHub, PowerPoint to download) |
+| `presentation/` | Demo slides (PDF) |
 | `output/` | Created when you run the program, not in git: ledger and run log |
 
 Each row stores the ID of its last email in `Last Email ID`, so it can be traced back to its source.
